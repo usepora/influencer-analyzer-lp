@@ -29,9 +29,182 @@
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <header class="header"></header>
+  <header class="header" role="banner">
+    <nav class="nav container" role="navigation" aria-label="Main navigation">
+      <a href="/" class="nav__logo" aria-label="Vibe Influencer Marketing - Home">
+        <span class="nav__logo-icon">◆</span> Vibe
+      </a>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+      <div class="nav__menu" id="nav-menu">
+        <a href="#features" class="nav__link">Features</a>
+        <a href="#how-it-works" class="nav__link">How It Works</a>
+        <a href="#faq" class="nav__link">FAQ</a>
+        <a href="/signup" class="btn btn--primary nav__cta">Start Free</a>
+      </div>
+    </nav>
+  </header>
 
-  <main id="main-content"></main>
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="hero" class="hero section--dark">
+      <div class="container hero__container">
+        <div class="hero__content">
+          <h1 class="hero__title">Know If an Influencer Fits Your Brand — <span class="hero__title-accent">Before You Pay Them</span></h1>
+          <p class="hero__subtitle">Vibe uses AI to analyze real influencer content against your brand values. Get an alignment score, risk flags, and verified findings in minutes — not weeks.</p>
+          <div class="hero__ctas">
+            <a href="/signup" class="btn btn--primary btn--large">Start Free — 15 Credits Included</a>
+            <a href="#how-it-works" class="btn btn--secondary">See How It Works ↓</a>
+          </div>
+        </div>
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero__card">
+            <div class="hero__card-header">
+              <span class="hero__card-dot"></span>
+              <span class="hero__card-dot"></span>
+              <span class="hero__card-dot"></span>
+              <span class="hero__card-title">Alignment Report</span>
+            </div>
+            <div class="hero__score-ring">
+              <span class="hero__score-number">87</span>
+              <span class="hero__score-label">Alignment Score</span>
+            </div>
+            <div class="hero__card-badges">
+              <span class="hero__badge hero__badge--green">✓ Low Risk</span>
+              <span class="hero__badge hero__badge--purple">High Alignment</span>
+            </div>
+            <div class="hero__card-bars">
+              <div class="hero__bar"><span class="hero__bar-label">Positive</span><div class="hero__bar-track"><div class="hero__bar-fill hero__bar-fill--green" style="width:72%"></div></div></div>
+              <div class="hero__bar"><span class="hero__bar-label">Neutral</span><div class="hero__bar-track"><div class="hero__bar-fill hero__bar-fill--yellow" style="width:21%"></div></div></div>
+              <div class="hero__bar"><span class="hero__bar-label">Negative</span><div class="hero__bar-track"><div class="hero__bar-fill hero__bar-fill--red" style="width:7%"></div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problem / Pain Points Section -->
+    <section id="problem" class="section problem">
+      <div class="container">
+        <h2>Influencer Marketing Shouldn't Be a Guessing Game</h2>
+        <p class="section__subtitle">Brands waste time and money on partnerships that don't align. Here's why the old way doesn't work.</p>
+        <div class="problem__grid">
+          <div class="problem__card animate-on-scroll">
+            <div class="problem__icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <h3>Manual Vetting Takes Forever</h3>
+            <p>The average brand spends <strong>5+ hours</strong> vetting a single influencer. Scrolling through posts, reading comments, checking for red flags — it doesn't scale.</p>
+          </div>
+          <div class="problem__card animate-on-scroll">
+            <div class="problem__icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <h3>Misalignment Costs Real Money</h3>
+            <p><strong>71% of marketers</strong> say finding the right influencer is their biggest challenge. One bad partnership can damage years of brand equity.</p>
+          </div>
+          <div class="problem__card animate-on-scroll">
+            <div class="problem__icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h3>Gut Feeling Isn't a Strategy</h3>
+            <p>Without data-driven analysis, you're betting your brand reputation on intuition. <strong>Tech brands need precision</strong>, not guesswork.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="section section--dark how-it-works">
+      <div class="container">
+        <h2>From Brand Profile to Alignment Report in 3 Steps</h2>
+        <p class="section__subtitle">Set up once, analyze unlimited influencers. Each analysis takes just minutes.</p>
+        <div class="steps">
+          <div class="step animate-on-scroll">
+            <div class="step__number">1</div>
+            <div class="step__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <h3>Set Up Your Brand Profile</h3>
+            <p>Enter your brand values, guidelines, and tone of voice — or just paste your website URL and our AI fills it in automatically.</p>
+          </div>
+          <div class="step__connector" aria-hidden="true"></div>
+          <div class="step animate-on-scroll">
+            <div class="step__number">2</div>
+            <div class="step__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </div>
+            <h3>Pick an Influencer</h3>
+            <p>Enter an influencer's Instagram handle. Vibe scrapes their real posts and videos, transcribes spoken content, and analyzes every piece of content.</p>
+          </div>
+          <div class="step__connector" aria-hidden="true"></div>
+          <div class="step animate-on-scroll">
+            <div class="step__number">3</div>
+            <div class="step__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            </div>
+            <h3>Get Your Alignment Report</h3>
+            <p>Receive a detailed report with an alignment score (0-100), sentiment breakdown, risk flags, and verification quotes pulled directly from posts.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Grid Section -->
+    <section id="features" class="section features">
+      <div class="container">
+        <h2>Built for Brands That Take Partnerships Seriously</h2>
+        <p class="section__subtitle">Everything you need to vet influencers with confidence — powered by AI, grounded in real data.</p>
+        <div class="features__grid">
+          <div class="feature__card animate-on-scroll">
+            <div class="feature__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 10 10H12V2z"/><path d="M20.16 7.8A10 10 0 0 0 12 2v10h10a10 10 0 0 0-1.84-4.2z" fill="currentColor" opacity="0.2"/></svg>
+            </div>
+            <h3>AI Alignment Scoring</h3>
+            <p>0-100 score powered by AI comparing real content against your brand values, guidelines, and tone of voice.</p>
+          </div>
+          <div class="feature__card animate-on-scroll">
+            <div class="feature__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </div>
+            <h3>Real Content Analysis</h3>
+            <p>Scrapes actual Instagram posts and Reels — no simulated data. Analyze what influencers actually share with their audience.</p>
+          </div>
+          <div class="feature__card animate-on-scroll">
+            <div class="feature__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+            </div>
+            <h3>Video Transcription</h3>
+            <p>Analyzes what influencers <em>say</em> in videos, not just captions. Spoken content is transcribed and analyzed for alignment.</p>
+          </div>
+          <div class="feature__card animate-on-scroll">
+            <div class="feature__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <h3>Auto Brand Profiling</h3>
+            <p>Paste your website URL and AI extracts your brand identity, values, and tone automatically. No manual data entry needed.</p>
+          </div>
+          <div class="feature__card animate-on-scroll">
+            <div class="feature__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <h3>Verification Quotes</h3>
+            <p>Every finding backed by direct quotes from posts with full context. Transparent, verifiable insights you can trust.</p>
+          </div>
+          <div class="feature__card animate-on-scroll">
+            <div class="feature__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+            </div>
+            <h3>Shareable Reports</h3>
+            <p>Share reports via public links with prospects, stakeholders, and team members. No login required to view.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <footer class="footer"></footer>
 
