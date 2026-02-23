@@ -27,6 +27,119 @@
 
   <!-- Styles -->
   <link rel="stylesheet" href="css/styles.css">
+
+  <!-- JSON-LD Schema: FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is AI influencer vetting?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "AI influencer vetting is the process of using artificial intelligence to automatically analyze an influencer's content, values, and messaging to determine how well they align with a brand's identity. Vibe automates this by scraping real Instagram posts and videos, transcribing spoken content, and generating a detailed alignment report with a 0-100 score."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does Vibe analyze influencer content?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Vibe uses a 3-step AI analysis pipeline. First, it scrapes an influencer's real Instagram posts and Reels via the Apify API. Second, it transcribes video content using OpenAI's speech-to-text. Third, Claude AI runs a structured analysis chain — summarizing content, performing sentiment and risk analysis, and generating an alignment score with verification quotes pulled directly from posts."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What platforms does Vibe support?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Vibe currently supports Instagram, including both static posts and Reels/video content. Support for TikTok, YouTube, and X (Twitter) is planned for future releases."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How accurate is the alignment score?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Vibe's alignment score analyzes actual influencer content against your specific brand values, guidelines, and tone of voice. Every finding is backed by a verification quote — a direct excerpt from the influencer's post — so you can verify the AI's assessment yourself. The score reflects real content analysis, not just follower metrics."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How many credits do I get for free?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Every new account starts with 15 free credits. Each influencer analysis costs 1 credit. That gives you 15 full alignment reports to evaluate the platform — no credit card required."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I share reports with my team?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Every alignment report has a shareable public link. Share it with stakeholders, team members, or clients. Recipients see the alignment score and summary, with the full report available after signing up."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Vibe designed for tech and AI brands?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Vibe works for any brand, but it's especially effective for tech and AI companies where brand-influencer alignment is critical. Tech audiences are discerning — a misaligned influencer partnership can damage credibility fast. Vibe's AI-powered analysis catches subtle misalignments that manual reviews miss."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How is Vibe different from other influencer marketing tools?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Most influencer platforms focus on discovery and metrics — follower count, engagement rate, demographics. Vibe focuses on what actually matters: content alignment. It analyzes what influencers actually say and post, comparing it against your specific brand values. Every finding includes a direct quote from the influencer's content, giving you transparent, verifiable insights."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- JSON-LD Schema: SoftwareApplication -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Vibe Influencer Marketing",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "description": "AI-powered influencer vetting tool that analyzes real Instagram content against your brand values to generate alignment scores and verified findings.",
+    "url": "https://vibeinfluencer.com",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD",
+      "description": "Free trial with 15 credits"
+    },
+    "featureList": [
+      "AI Alignment Scoring (0-100)",
+      "Real Instagram Content Analysis",
+      "Video Transcription",
+      "Auto Brand Profiling",
+      "Verification Quotes",
+      "Shareable Reports"
+    ]
+  }
+  </script>
+
+  <!-- JSON-LD Schema: Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Vibe Influencer Marketing",
+    "url": "https://vibeinfluencer.com",
+    "description": "AI-powered influencer vetting platform for tech brands.",
+    "sameAs": []
+  }
+  </script>
 </head>
 <body>
   <header class="header" role="banner">
